@@ -1,6 +1,6 @@
 {
   "_how_to_update": "Edit this file on GitHub (pencil icon). Each list is independent. Add an item by copying an existing one. Keep 'last_checked' honest — it shows on the site. Eat/drink/do entries need: name, area (city), hood, kind, why, known_for, address, website, lat, lon, reviews (Google Maps search link). Markets need: name, area, hood, kind, when, season, address, website, lat, lon. Festivals need: name, area, place, kind, usually, latest, start/end (ISO, or null), url, month (1-12).",
-  "last_checked": "2026-11-09",
+  "last_checked": "2026-12-14",
   "developments": [
     {
       "name": "Universal Kids Resort",
@@ -117,10 +117,10 @@
       "city": "McKinney",
       "type": "Entertainment venue",
       "status": "Under construction",
-      "timing": "About 70–75% complete as of late October 2026; developer targeting completion in Q1 2027, opening date not yet announced",
+      "timing": "First show scheduled for April 15, 2027 (a \"Homegrown McKinney Showcase\"); official grand opening expected later in 2027",
       "summary": "A 20,000-seat outdoor concert venue near US 75 and SH 121, developed by Venu.",
-      "source": "Community Impact (October 2026)",
-      "url": "https://communityimpact.com/mckinney/development/sunset-amphitheater-construction-work-surpasses-70-completion-in-mckinney/"
+      "source": "Community Impact (December 2026)",
+      "url": "https://communityimpact.com/mckinney/arts-entertainment/sunset-amphitheater-to-open-april-15-for-homegrown-mckinney-showcase/"
     },
     {
       "name": "Mixed-use project near Grapevine Mills",
@@ -146,31 +146,11 @@
       "name": "Klyde Warren Park expansion",
       "city": "Dallas",
       "type": "Park",
-      "status": "Planned",
-      "timing": "Construction expected to begin before the end of 2026 and take about 24 months",
+      "status": "Under construction",
+      "timing": "TxDOT lists the deck construction (contractor Archer Western) as running fall 2026 to 2029, about 1% complete as of November 2026",
       "summary": "Adds 1.7 acres on the west end of the deck park over Woodall Rogers Freeway, including a lawn that becomes an ice rink in winter, an overlook and a two-level event pavilion.",
-      "source": "CultureMap Dallas (June 2026)",
-      "url": "https://dallas.culturemap.com/news/city-life/klyde-warren-park-expansion-2026/"
-    },
-    {
-      "name": "Halperin Park (Phase One)",
-      "city": "Dallas",
-      "type": "Park",
-      "status": "Open",
-      "timing": "Opened May 9, 2026",
-      "summary": "A deck park over I-35E in Oak Cliff next to the Dallas Zoo. Phase One covers about 2.8 acres of a planned five-acre park.",
-      "source": "Dallas Express (May 2026)",
-      "url": "https://dallasexpress.com/city/halperin-park-grand-opening-oak-cliff-deck-park-opens-saturday/"
-    },
-    {
-      "name": "IKEA Rockwall",
-      "city": "Rockwall",
-      "type": "Major retail",
-      "status": "Open",
-      "timing": "Opened May 13, 2026",
-      "summary": "A smaller-format IKEA at 1801 E. Interstate 30, anchoring a 65-plus-acre mixed-use development.",
-      "source": "CultureMap Dallas (May 2026)",
-      "url": "https://dallas.culturemap.com/news/home-design/furniture-fave-ikea-reveals-grand-opening-date-for-rockwall-store/"
+      "source": "TxDOT (November 2026)",
+      "url": "https://www.txdot.gov/content/dam/docs/district/dal/projects-by-county/dallas-county-construction-november-2026.pdf"
     },
     {
       "name": "Dallas Midtown (former Valley View Mall site)",
@@ -251,6 +231,46 @@
       "summary": "A deal worth more than $1 billion, with at least $750 million from the Cowboys and up to $273 million from the city, for stadium renovations plus security, traffic and pedestrian improvements. The lease is extended to 2055.",
       "source": "NBC DFW (April 2026)",
       "url": "https://www.nbcdfw.com/news/local/att-stadium-investment-approved-arlington-council-vote/4013536/"
+    },
+    {
+      "name": "Mavericks downtown arena and entertainment district",
+      "city": "Dallas",
+      "type": "Sports / entertainment",
+      "status": "Planned",
+      "timing": "Deal with the city announced December 1, 2026; the team does not expect to move from American Airlines Center until 2032",
+      "summary": "A new arena and entertainment complex planned on about 48 acres of city-owned land near Dallas City Hall, estimated at about $3.2 billion. The city would own the arena and lease it to the Mavericks for 30 years, and the team would own a planned hotel.",
+      "source": "CultureMap Dallas (December 2026)",
+      "url": "https://dallas.culturemap.com/news/city-life/mavericks-downtown-arena-city-hall/"
+    },
+    {
+      "name": "Shops at Willow Bend redevelopment",
+      "city": "Plano",
+      "type": "Mixed-use",
+      "status": "Planned",
+      "timing": "Mall demolition scheduled to start in Q1 2027; the city's letter of intent with the Dallas Stars for an arena on the site expired November 30, 2026, after Plano voters rejected proposed venue taxes in November",
+      "summary": "Owner Centennial plans to demolish the mall for a mixed-use redevelopment. A Dallas Stars arena had been proposed as its anchor, but no arena agreement is currently in place.",
+      "source": "Community Impact (December 2026)",
+      "url": "https://communityimpact.com/plano/development/plano-dallas-stars-agreement-on-willow-bend-arena-expires/"
+    },
+    {
+      "name": "McKinney National Airport passenger terminal",
+      "city": "McKinney",
+      "type": "Transportation",
+      "status": "Open",
+      "timing": "Opened with the first Avelo Airlines flight November 11, 2026; more routes began in mid-December 2026",
+      "summary": "A 46,000 sq ft, four-gate commercial terminal at 1910 FM 546, giving Collin County its own airline service. Avelo flies nonstop to cities including Las Vegas, Orlando, Atlanta, Denver and Nashville.",
+      "source": "Community Impact (November 2026)",
+      "url": "https://communityimpact.com/mckinney/transportation/avelo-airlines-launches-1st-flight-out-of-mckinney-national-airport/"
+    },
+    {
+      "name": "Fort Worth Convention Center expansion, Phase II",
+      "city": "Fort Worth",
+      "type": "Convention center",
+      "status": "Planned",
+      "timing": "City said Phase II construction is anticipated to begin in late 2026 and run through early 2030",
+      "summary": "A $606 million second phase of the downtown convention center's expansion and modernization, following the $95 million first phase completed in December 2025. The center is to stay open during construction.",
+      "source": "City of Fort Worth (December 2025)",
+      "url": "https://www.fortworthtexas.gov/files/assets/public/v/1/public-events/documents/release-fort-worth-convention-center-phase-1-ribbon-cut-dec.-8-final.pdf"
     }
   ],
   "eat": [
@@ -5167,105 +5187,6 @@
       "source": "FOX 4 (July 2026)"
     },
     {
-      "name": "Frisco Community Parade",
-      "start": "2026-11-14",
-      "end": null,
-      "city": "Frisco · Main Street",
-      "kind": "Parade",
-      "url": "https://www.friscotexas.gov/221/Special-Events",
-      "source": "Organizer"
-    },
-    {
-      "name": "Fort Worth Parade of Lights",
-      "start": "2026-11-22",
-      "end": null,
-      "city": "Fort Worth · Downtown",
-      "kind": "Holiday",
-      "url": "https://fortworthparadeoflights.org/",
-      "source": "Fort Worth Parade of Lights"
-    },
-    {
-      "name": "Christmas Capital of Texas season + Carol of Lights",
-      "start": "2026-11-23",
-      "end": null,
-      "city": "Grapevine · Main Street",
-      "kind": "Holiday",
-      "url": "https://www.grapevinetexasusa.com/",
-      "source": "Grapevine CVB"
-    },
-    {
-      "name": "Dallas YMCA Turkey Trot",
-      "start": "2026-11-26",
-      "end": null,
-      "city": "Dallas · Downtown",
-      "kind": "Race",
-      "url": "https://ymcadallas.org/turkeytrot",
-      "source": "YMCA of Metropolitan Dallas"
-    },
-    {
-      "name": "Home for the Holidays",
-      "start": "2026-11-27",
-      "end": "2026-11-29",
-      "city": "McKinney · Historic Downtown McKinney",
-      "kind": "Holiday",
-      "url": "https://downtownmckinney.com/events/home-for-the-holidays",
-      "source": "Organizer"
-    },
-    {
-      "name": "Parade of Lights",
-      "start": "2026-12-03",
-      "end": null,
-      "city": "Grapevine · Main Street",
-      "kind": "Holiday",
-      "url": "https://www.grapevinetexasusa.com/",
-      "source": "Grapevine CVB"
-    },
-    {
-      "name": "Dallas Holiday Parade",
-      "start": "2026-12-05",
-      "end": null,
-      "city": "Dallas · Downtown",
-      "kind": "Holiday",
-      "url": "https://dallasholidayparade.com/",
-      "source": "Dallas Holiday Parade"
-    },
-    {
-      "name": "Klyde Warren Park Tree Lighting Celebration",
-      "start": "2026-12-05",
-      "end": null,
-      "city": "Dallas · Klyde Warren Park",
-      "kind": "Holiday",
-      "url": "https://www.klydewarrenpark.org/signature-events-2026",
-      "source": "Klyde Warren Park"
-    },
-    {
-      "name": "Prosper Christmas Festival",
-      "start": "2026-12-05",
-      "end": null,
-      "city": "Prosper · Downtown Prosper",
-      "kind": "Holiday",
-      "url": "https://prospertx.gov/christmasfestival",
-      "source": "Organizer"
-    },
-    {
-      "name": "Christmas in the Park",
-      "start": "2026-12-05",
-      "end": null,
-      "city": "Murphy · Murphy",
-      "kind": "Holiday",
-      "url": "https://murphytx.org/330",
-      "source": "Organizer"
-    },
-    {
-      "name": "Merry Main Street + Santa & Friends Parade",
-      "start": "2026-12-05",
-      "end": null,
-      "city": "Frisco · Simpson Plaza / Main Street",
-      "kind": "Holiday",
-      "url": "https://www.friscotexas.gov/916/Merry-Main-Street",
-      "source": "City of Frisco"
-    },
-    {
       "name": "Downtown Allen Holiday Lights",
       "start": "2026-12-05",
       "end": "2027-01-06",
@@ -5275,22 +5196,13 @@
       "source": "City of Allen"
     },
     {
-      "name": "BMW Dallas Marathon race weekend",
-      "start": "2026-12-11",
-      "end": "2026-12-13",
-      "city": "Dallas · Downtown",
-      "kind": "Race",
-      "url": "https://www.dallasmarathon.com/",
-      "source": "dallasmarathon.com"
-    },
-    {
-      "name": "Holiday Lights Parade & tree lighting",
-      "start": "2026-12-12",
+      "name": "Lone Star NYE fireworks and drone show at Reunion Tower",
+      "start": "2026-12-31",
       "end": null,
-      "city": "Arlington · Downtown",
+      "city": "Dallas · Reunion Tower",
       "kind": "Holiday",
-      "url": "https://www.arlingtontx.gov/Community-Calendar/Other-Community-Events/Holiday-Lights-Parade",
-      "source": "City of Arlington"
+      "url": "https://www.visitdallas.com/events/lone-star-nye-2026-at-reunion-tower/",
+      "source": "Visit Dallas"
     },
     {
       "name": "Goodyear Cotton Bowl Classic (CFP Quarterfinal)",
@@ -5309,6 +5221,60 @@
       "kind": "Rodeo",
       "url": "https://www.fwssr.com/",
       "source": "Visit Fort Worth"
+    },
+    {
+      "name": "City of Dallas MLK Day Parade",
+      "start": "2027-01-18",
+      "end": null,
+      "city": "Dallas",
+      "kind": "Parade",
+      "url": "https://dallasexpress.com/city/dallas-announces-45th-annual-mlk-celebration-week-with-theme-let-love-have-the-last-word/",
+      "source": "Dallas Express (December 2026)"
+    },
+    {
+      "name": "Dallas Blooms",
+      "start": "2027-02-20",
+      "end": "2027-04-04",
+      "city": "Dallas · Dallas Arboretum",
+      "kind": "Festival",
+      "url": "https://www.dallasarboretum.org/events-activities/dallas-blooms",
+      "source": "Dallas Arboretum"
+    },
+    {
+      "name": "The Cowtown race weekend",
+      "start": "2027-02-27",
+      "end": "2027-02-28",
+      "city": "Fort Worth · Will Rogers Memorial Center",
+      "kind": "Race",
+      "url": "https://cowtownmarathon.org/",
+      "source": "The Cowtown"
+    },
+    {
+      "name": "Texas Rangers home opener",
+      "start": "2027-04-01",
+      "end": null,
+      "city": "Arlington · Globe Life Field",
+      "kind": "Sports",
+      "url": "https://www.mlb.com/news/press-release-texas-rangers-announce-game-times-for-2027-regular-season-home-games-at-globe-life-field",
+      "source": "Texas Rangers"
+    },
+    {
+      "name": "Fort Worth Food + Wine Festival",
+      "start": "2027-04-01",
+      "end": "2027-04-04",
+      "city": "Fort Worth",
+      "kind": "Food & wine",
+      "url": "https://fortworthbusiness.com/?p=884510",
+      "source": "Fort Worth Business Press (April 2026)"
+    },
+    {
+      "name": "Sunset Amphitheater first show (Homegrown McKinney Showcase)",
+      "start": "2027-04-15",
+      "end": null,
+      "city": "McKinney · Sunset Amphitheater",
+      "kind": "Concert",
+      "url": "https://communityimpact.com/mckinney/arts-entertainment/sunset-amphitheater-to-open-april-15-for-homegrown-mckinney-showcase/",
+      "source": "Community Impact (December 2026)"
     },
     {
       "name": "PGA Championship",
