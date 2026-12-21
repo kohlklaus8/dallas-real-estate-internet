@@ -1,6 +1,6 @@
 {
   "_how_to_update": "Edit this file on GitHub (pencil icon). Each list is independent. Add an item by copying an existing one. Keep 'last_checked' honest — it shows on the site. Eat/drink/do entries need: name, area (city), hood, kind, why, known_for, address, website, lat, lon, reviews (Google Maps search link). Markets need: name, area, hood, kind, when, season, address, website, lat, lon. Festivals need: name, area, place, kind, usually, latest, start/end (ISO, or null), url, month (1-12).",
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-21",
   "developments": [
     {
       "name": "Universal Kids Resort",
@@ -127,10 +127,10 @@
       "city": "Grapevine",
       "type": "Mixed-use",
       "status": "Planned",
-      "timing": "Approved by Grapevine City Council June 2, 2026; developer hoped to obtain building permits in summer 2026",
+      "timing": "Approved by Grapevine City Council June 2, 2026; state filings list the hotel's construction start as November 15, 2026 with completion in November 2028, and the apartments as starting February 2027",
       "summary": "A 28.7-acre Trammell Crow Company project with up to 248 apartments and a 222-room Sandman Signature Hotel near Grapevine Mills.",
-      "source": "Community Impact (June 2026)",
-      "url": "https://communityimpact.com/grapevine-colleyville-southlake/development/287-acre-development-to-add-hotels-multifamily-housing-near-grapevine-mills/"
+      "source": "Texas Department of Licensing and Regulation filing (October 2026)",
+      "url": "https://www.tdlr.texas.gov/TABS/Projects/TABS2027002526"
     },
     {
       "name": "Westside Village",
@@ -237,9 +237,9 @@
       "city": "Dallas",
       "type": "Sports / entertainment",
       "status": "Planned",
-      "timing": "Deal with the city announced December 1, 2026; the team does not expect to move from American Airlines Center until 2032",
+      "timing": "City Council voted unanimously December 1, 2026 to authorize negotiating the deal; the city and team aim to sign final agreements by July 1, 2027, and financing still needs a separate council vote. The Mavericks are to keep playing at American Airlines Center through 2031",
       "summary": "A new arena and entertainment complex planned on about 48 acres of city-owned land near Dallas City Hall, estimated at about $3.2 billion. The city would own the arena and lease it to the Mavericks for 30 years, and the team would own a planned hotel.",
-      "source": "CultureMap Dallas (December 2026)",
+      "source": "CultureMap Dallas and D Magazine (December 2026)",
       "url": "https://dallas.culturemap.com/news/city-life/mavericks-downtown-arena-city-hall/"
     },
     {
@@ -271,6 +271,36 @@
       "summary": "A $606 million second phase of the downtown convention center's expansion and modernization, following the $95 million first phase completed in December 2025. The center is to stay open during construction.",
       "source": "City of Fort Worth (December 2025)",
       "url": "https://www.fortworthtexas.gov/files/assets/public/v/1/public-events/documents/release-fort-worth-convention-center-phase-1-ribbon-cut-dec.-8-final.pdf"
+    },
+    {
+      "name": "Harold Simmons Park (West Overlook)",
+      "city": "Dallas",
+      "type": "Park",
+      "status": "Under construction",
+      "timing": "Broke ground April 8, 2025; the first 12-acre phase of the West Overlook is expected to open in late 2028",
+      "summary": "A planned 250-acre park along the Trinity River between the Margaret McDermott and Ronald Kirk bridges. The first section, the West Overlook, is planned to include an event lawn, play areas and a skate park.",
+      "source": "Dallas Morning News via Yahoo News (November 2026)",
+      "url": "https://www.yahoo.com/news/articles/stephens-greth-foundation-donates-15-153200236.html"
+    },
+    {
+      "name": "Holford Road soccer complex",
+      "city": "Garland",
+      "type": "Sports / park",
+      "status": "Planned",
+      "timing": "A $46.3 million construction contract with Lee Lewis Construction was on the City Council's December 15, 2026 consent agenda; no opening date announced",
+      "summary": "A city-built youth and recreation soccer complex at Holford Road and the President George Bush Turnpike, with eight fields, futsal courts, an indoor facility and playgrounds, plus land set aside for future restaurants, retail and possibly a hotel.",
+      "source": "City of Garland (August 2026); Mayor Dylan Hedrick's council notes (December 2026)",
+      "url": "https://www.garlandtx.gov/m/newsflash/Home/Detail/3831"
+    },
+    {
+      "name": "Granville Arts Center renovation",
+      "city": "Garland",
+      "type": "Arts venue",
+      "status": "Planned",
+      "timing": "Venue closes for construction in 2027 after its final December 2026 shows; in December 2026 the city changed its contracting method and said construction will continue into 2028",
+      "summary": "A $25 million, voter-approved renovation of downtown Garland's main performing arts center, updating its systems, accessibility and rehearsal space. Performances move to other Garland venues during construction.",
+      "source": "City of Garland (December 2026)",
+      "url": "https://www.garlandtx.gov/4447/Proposition-C---Cultural-Arts"
     }
   ],
   "eat": [
@@ -5275,6 +5305,15 @@
       "kind": "Concert",
       "url": "https://communityimpact.com/mckinney/arts-entertainment/sunset-amphitheater-to-open-april-15-for-homegrown-mckinney-showcase/",
       "source": "Community Impact (December 2026)"
+    },
+    {
+      "name": "MAIN ST. Fort Worth Arts Festival",
+      "start": "2027-04-15",
+      "end": "2027-04-18",
+      "city": "Fort Worth · Downtown Main Street",
+      "kind": "Arts festival",
+      "url": "https://mainstreetartsfest.org",
+      "source": "MAIN ST. Fort Worth Arts Festival"
     },
     {
       "name": "PGA Championship",
