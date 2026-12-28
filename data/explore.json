@@ -1,6 +1,6 @@
 {
   "_how_to_update": "Edit this file on GitHub (pencil icon). Each list is independent. Add an item by copying an existing one. Keep 'last_checked' honest — it shows on the site. Eat/drink/do entries need: name, area (city), hood, kind, why, known_for, address, website, lat, lon, reviews (Google Maps search link). Markets need: name, area, hood, kind, when, season, address, website, lat, lon. Festivals need: name, area, place, kind, usually, latest, start/end (ISO, or null), url, month (1-12).",
-  "last_checked": "2026-12-21",
+  "last_checked": "2026-12-27",
   "developments": [
     {
       "name": "Universal Kids Resort",
@@ -301,6 +301,36 @@
       "summary": "A $25 million, voter-approved renovation of downtown Garland's main performing arts center, updating its systems, accessibility and rehearsal space. Performances move to other Garland venues during construction.",
       "source": "City of Garland (December 2026)",
       "url": "https://www.garlandtx.gov/4447/Proposition-C---Cultural-Arts"
+    },
+    {
+      "name": "Americana by Loews Hotels",
+      "city": "Arlington",
+      "type": "Hotel / event venue",
+      "status": "Under construction",
+      "timing": "The Sheraton Arlington was imploded June 6, 2026 to start construction; KERA reported the hotel is set to open in 2029 (Loews had said late 2028 or early 2029)",
+      "summary": "A $500 million, 507-room hotel with indoor and outdoor event space on the former Sheraton site at 1500 Convention Center Drive in the Entertainment District. It will be Loews' third hotel in Arlington.",
+      "source": "KERA News (June 2026)",
+      "url": "https://www.keranews.org/news/2026-06-06/arlington-sheraton-imploded-makes-way-for-new-loews-hotel"
+    },
+    {
+      "name": "Trackside Junction",
+      "city": "Celina",
+      "type": "Downtown / mixed-use",
+      "status": "Planned",
+      "timing": "Work on a replacement parking lot to begin December 2026 and finish early 2027; main site groundbreaking planned for spring 2027, with completion required by June 30, 2028",
+      "summary": "A Nack Development project turning a city parking lot on Pecan Street in downtown Celina into two buildings with office space, five for-sale live-work condos and ground-floor shops. The city is contributing $1.7 million in TIRZ funds plus a $350,000 EDC grant.",
+      "source": "Community Impact (December 2026)",
+      "url": "https://communityimpact.com/prosper-celina/development/city-funds-fuel-redevelopment-in-downtown-celina/"
+    },
+    {
+      "name": "Lavon Farms",
+      "city": "Plano",
+      "type": "Master-planned community",
+      "status": "Planned",
+      "timing": "Approved by Plano City Council December 2025; construction of the multifamily portion is scheduled to start February 2027",
+      "summary": "A 215-acre development in east Plano planned with single-family and multifamily homes, a micro farm and ranch, open space, farmers markets and an assembly hall.",
+      "source": "Community Impact (December 2026)",
+      "url": "https://communityimpact.com/plano/development/lavon-farms-development-to-start-in-2027/"
     }
   ],
   "eat": [
